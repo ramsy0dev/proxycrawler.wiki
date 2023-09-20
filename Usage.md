@@ -1,5 +1,3 @@
-# Usage
-
 In this section we will be convering how to use proxycrawler and what are the differents commands and switches does it have. Let's start off first by covering each command and it's description or purpose, as you can see in the following table we have each command with it's description:
 
 | Command | Description |
