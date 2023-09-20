@@ -11,7 +11,7 @@ As you can see, each command has it's own purpose. We will now go into how we ca
 
 * ## `scrap`
 
-the `scrap` command start the crawler that will go into the process of scraping proxies from services which are as of [v0.1.0](https://github.com/ramsy0dev/proxycrawler/releases/tag/v0.1.0): [free-proxy-list.net](https://free-proxy-list.net) and [Geonode.net](https:/geonode.net). The first service to be scrapped is [free-proxy-list.net](https://free-proxy-list.net) and this cannot be changed (in the future version you will be able to choose which service to use first).
+the `scrap` command start the crawler that will go into the process of scraping proxies from services which are as of [v0.2.0](https://github.com/ramsy0dev/proxycrawler/releases/tag/v0.2.0): [free-proxy-list.net](https://free-proxy-list.net) and [Geonode.net](https:/geonode.net). The first service to be scrapped is [free-proxy-list.net](https://free-proxy-list.net) and this cannot be changed (in the future version you will be able to choose which service to use first).
 
 now let's see a basic usage of this command:
 
