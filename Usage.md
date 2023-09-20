@@ -3,7 +3,7 @@ In this section we will be covering how to use proxycrawler and what are the dif
 | Command | Description |
 | ------- | ----------- |
 | `scrap`   | Scrap proxies from supported services |
-| `validate`| Validate a proxy list from a file. The proxies should be formatted like so <protocol>://<ip>:<port> |
+| `validate`| Validate a proxy list from a file. The proxies should be formatted like so protocol://ip:port |
 | `export-db` | Export the saved proxies from the database and validate them |
 | `version` | proxycrawler's version |
 
