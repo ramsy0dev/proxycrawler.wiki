@@ -1,9 +1,9 @@
-In this section we will be convering how to use proxycrawler and what are the differents commands and switches does it have. Let's start off first by covering each command and it's description or purpose, as you can see in the following table we have each command with it's description:
+In this section we will be covering how to use proxycrawler and what are the different commands and switches does it have. Let's start off first by covering each command and it's description or purpose, as you can see in the following table we have each command with it's description:
 
 | Command | Description |
 | ------- | ----------- |
 | `scrap`   | Scrap proxies from supported services |
-| `validate`| Validate a proxy list from a file. The proxies should be formated like so <protocol>://<ip>:<port> |
+| `validate`| Validate a proxy list from a file. The proxies should be formatted like so <protocol>://<ip>:<port> |
 | `export-db` | Export the saved proxies from the database and validate them |
 | `version` | proxycrawler's version |
 
@@ -41,7 +41,7 @@ the output will be something like this:
            'socks5://20.219.177.73:3129'}
 ```
 
-As you can see the message saying "Found a valid proxy" shows that a valid proxy was found now these proxies will be automatically saved into the output file after scrapping of that particellar service is finished, this can be disabled by using the switch `--enable-save-on-run`. You may notice that the `ip` and `port` of the proxy is repeated in the line here `{'http': 'http://20.219.177.73:3129', 'socks4': 'socks4://20.219.177.73:3129', 'socks5': 'socks5://20.219.177.73:3129'}` but that is because proxycrawler have found that it's works with multiple protocols being http, socks4 and sock5. This will vary from service into an other depending on if the service provide what protocol is supported if not then it will go through all of them trying to validate the proxy. A part from saving to an output file, proxycrawler also saves into a local sqlite database located at `~/.config/proxycrawler/database.db`, this can be useful to keep track of the proxies that you previously found and you can then check if they are still valid or not using the command `export-db` which will export and validate them for you.
+As you can see the message saying "Found a valid proxy" shows that a valid proxy was found now these proxies will be automatically saved into the output file after scrapping of that particular service is finished, this can be disabled by using the switch `--enable-save-on-run`. You may notice that the `ip` and `port` of the proxy is repeated in the line here `{'http': 'http://20.219.177.73:3129', 'socks4': 'socks4://20.219.177.73:3129', 'socks5': 'socks5://20.219.177.73:3129'}` but that is because proxycrawler have found that it's works with multiple protocols being http, socks4 and sock5. This will vary from service into an other depending on if the service provide what protocol is supported if not then it will go through all of them trying to validate the proxy. A part from saving to an output file, proxycrawler also saves into a local SQLite database located at `~/.config/proxycrawler/database.db`, this can be useful to keep track of the proxies that you previously found and you can then check if they are still valid or not using the command `export-db` which will export and validate them for you.
 
 Switches for `scrap`:
 
@@ -140,7 +140,7 @@ Switches for `export-db`:
 | `--validate` | Validate proxies [default: True] |
 | `--enable-save-on-run` | Save valid proxies while proxycrawler is still running (can be useful in case of a bad internet connection) [default: True] | 
 | `--group-by-protocol` | Save proxies into separate files based on the supported protocols [http, https, socks4, sock5] |
-| `--output-file-path` | Costum output file path to save results (.txt) |
+| `--output-file-path` | Custom output file path to save results (.txt) |
 
 
 * ## `version`
